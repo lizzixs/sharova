@@ -1,0 +1,74 @@
+﻿<Window x:Class="fam.Tovary"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:fam"
+        mc:Ignorable="d"  Loaded="Tovary_Loaded"
+        Title="Товары" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="3*"/>
+            <ColumnDefinition Width="2*"/>
+        </Grid.ColumnDefinitions>
+
+        <DataGrid Name="dgtovara" 
+           Grid.Row="1" 
+           Margin="10"
+           AutoGenerateColumns="True"
+           IsReadOnly="True"
+           CanUserAddRows="False"
+           CanUserDeleteRows="False"
+           SelectionMode="Single"
+           SelectionChanged="dataGridTovary_SelectionChanged"/>
+
+
+        <Border Grid.Column="1" Background="#FFC9B3EA">
+            <StackPanel Margin="20,20,20,0" VerticalAlignment="Top" Height="404">
+                <TextBlock Text="Название товара" 
+                        FontSize="18" 
+                        FontWeight="Bold"
+                        Margin="40,0,0,10"/>
+
+                <TextBox x:Name="name_tov"
+                        Width="228" 
+                        Height="36"
+                       Margin="0,-8,0,20" RenderTransformOrigin="0.492,3.704"/>
+
+                <TextBlock Text="Категория" 
+                FontSize="18" 
+                FontWeight="Bold"
+                Margin="40,-8,0,10"/>
+
+
+                <ComboBox x:Name="Kategory"
+                Width="228" 
+                Height="38"
+               Margin="0,-8,0,20"/>
+               
+
+                <TextBlock Text="ID товара" FontSize="18"  FontWeight="Bold"
+                     Margin="-100,-8,0,10" Grid.Column="1" Width="95"/>
+                <TextBox x:Name="ID"
+                  Width="120" 
+                  Height="35"
+                  Margin="-100,-8,0,10" RenderTransformOrigin="0.492,3.704"/>
+
+                <Button x:Name="btnAdd" Content="Добавить" 
+                     Width="120" 
+                     Height="35" 
+                     Margin="-100,0,0,10" Click="btnAdd_Click"/>
+                <Button x:Name="btnEdit" Content="Изменить" 
+                     Width="120" 
+                     Height="35" 
+                     Margin="-100,0,0,10"
+                     Click="btnEdit_Click"/>
+                <Button x:Name="btnDelete" Content="Удалить" 
+                     Width="120" 
+                     Height="35"
+                     Margin="-100,0,0,10" Click="btnDelete_Click"/>
+                
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

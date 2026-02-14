@@ -1,0 +1,24 @@
+﻿<Window x:Class="fam.NewForm"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:fam"
+        mc:Ignorable="d"
+        Title="NewForm" Height="450" Width="800">
+    <DockPanel>
+        <Menu Height="30" DockPanel.Dock="Top">
+            <MenuItem Header="Файл" BorderBrush="DarkGray">
+                <MenuItem Header="Регистрация" BorderBrush="DarkGray"/>
+                <MenuItem Header="Выход" Click="Exit_Click"  BorderBrush="DarkGray"/>
+            </MenuItem>
+            <MenuItem Name="Tov" Header="Товары" BorderBrush="DarkGray" Click="Tov_Click"/>
+            <MenuItem Name="Kat" Header="Типы товаров" Height="30" BorderBrush="DarkGray" Click="Type_Click"/>
+            <MenuItem Name="Schet" Header="Платежи" BorderBrush="DarkGray" Click="Platez_Click"/>
+            <MenuItem Name="Famil" Header="Члены Семьи" BorderBrush="DarkGray" Click="Famil_Click"/>
+        </Menu>
+        <ContentControl>
+            <DataGrid Name="dg" Margin="5" AutoGenerateColumns="True"/>
+        </ContentControl>
+    </DockPanel>
+</Window>

@@ -1,0 +1,85 @@
+﻿<Window x:Class="fam.Family"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:fam"
+        mc:Ignorable="d" Loaded="Family_Loaded"
+        Title="Члены семьи" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="3*"/>
+            <ColumnDefinition Width="2*"/>
+        </Grid.ColumnDefinitions>
+
+        <DataGrid Name="dgfam" 
+   Grid.Row="1" 
+   Margin="10"
+   AutoGenerateColumns="True"
+   IsReadOnly="True"
+   CanUserAddRows="False"
+   CanUserDeleteRows="False"
+   SelectionMode="Single"
+   SelectionChanged="dataGridFamily_SelectionChanged"/>
+
+
+        <Border Grid.Column="1" Background="#FFC9B3EA">
+            <StackPanel Margin="20,20,20,0" VerticalAlignment="Top" Height="404">
+                <TextBlock Text="ID" 
+                FontSize="18" 
+                FontWeight="Bold"
+                Margin="40,0,0,10" Width="239"/>
+
+                <TextBox x:Name="ID_fam"
+                Width="199" 
+                Height="30"
+               Margin="0,-8,0,20" />
+
+                <TextBlock Text="Статус" 
+                    FontSize="18" 
+                    FontWeight="Bold"
+                    Margin="40,-20,0,10" Height="22"/>    
+
+                <TextBox x:Name="Status"
+                Width="204" 
+                Height="35"
+                Margin="0,-8,0,20" RenderTransformOrigin="0.492,3.704"/>
+
+                <TextBlock Text="Фамилия и имя" 
+                 FontSize="18" 
+                 FontWeight="Bold"
+                 Margin="40,-20,0,10"/>
+
+                <TextBox x:Name="name"
+                 Width="202" 
+                 Height="35"
+                 Margin="0,-8,0,20"/>
+
+                <TextBlock Text="Дата рождения" 
+                FontSize="18" 
+                FontWeight="Bold"
+                Margin="40,-20,0,10"/>
+
+                <DatePicker x:Name="date_rozd" Grid.Row="1" Grid.Column="4"
+                Width="202" 
+                Height="26"
+                Margin="0,-8,0,20" />
+               
+
+                <Button x:Name="btnfam_Add" Content="Добавить" 
+                 Width="120" 
+                 Height="35" 
+                 Click="btnAdd_Click"/>
+                <Button x:Name="btnfam_Edit" Content="Изменить" 
+                 Width="120" 
+                 Height="35"
+                 Click="btnEdit_Click"/>
+                <Button x:Name="btnfam_Delete" Content="Удалить" 
+                 Width="120" 
+                 Height="35"
+                 Click="btnfamDelete_Click"/>
+
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

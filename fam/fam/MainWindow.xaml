@@ -1,0 +1,22 @@
+﻿<Window x:Class="fam.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:fam"
+        mc:Ignorable="d"
+           Title="Авторизация" Height="450" Width="400"
+    Background="#C2C2FB">
+    <Grid Margin="30,10,30,30">
+        <TextBlock Text="АВТОРИЗАЦИЯ" FontSize="28" HorizontalAlignment="Center" Margin="0,10,0,0"/>
+        <TextBlock Text="Логин" FontSize="16" Margin="20,80,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="log" Text="user20_db" FontSize="16" Margin="100,80,20,0" Padding="5,2" Height="35" VerticalAlignment="Top" VerticalContentAlignment="Center" BorderBrush="Gray"/>
+        <TextBlock Text="Пароль" FontSize="16" Margin="20,130,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="pas" Text="user20" FontSize="16" Margin="100,130,20,0" Padding="5,2" Height="35" VerticalAlignment="Top" VerticalContentAlignment="Center" BorderBrush="Gray"/>
+        <TextBlock Text="Сервер" FontSize="16" Margin="20,180,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="serv" Text="stud-mssql.sttec.yar.ru,38325" FontSize="13" Margin="100,180,20,0" Padding="5,2" Height="35" VerticalAlignment="Top" VerticalContentAlignment="Center" BorderBrush="Gray"/>
+        <TextBlock Text="БД" FontSize="16" Margin="20,230,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="bd" Text="user20_db" FontSize="16" Margin="100,230,20,0" Padding="5,2" Height="35" VerticalAlignment="Top" VerticalContentAlignment="Center" BorderBrush="Gray"/>
+        <Button Content="Войти" Click="vxod_Click" Width="100" Height="40" FontSize="16" Background="#DCDCDC" HorizontalAlignment="Center" Margin="0,320,0,0"/>
+    </Grid>
+</Window>
